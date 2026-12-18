@@ -1,0 +1,35 @@
+{
+  "title": "要是那时候就认识你",
+  "pairs": [
+    {
+      "scene": "海边",
+      "before": "01-beach/before.png",
+      "after": "01-beach/after.png"
+    },
+    {
+      "scene": "咖啡馆",
+      "before": "02-cafe/before.png",
+      "after": "02-cafe/after.png"
+    },
+    {
+      "scene": "观景台",
+      "before": "03-lookout/before.png",
+      "after": "03-lookout/after.png"
+    },
+    {
+      "scene": "夜巷",
+      "before": "04-alley/before.png",
+      "after": "04-alley/after.png"
+    },
+    {
+      "scene": "砖墙",
+      "before": "05-corridor/before.png",
+      "after": "05-corridor/after.png"
+    },
+    {
+      "scene": "夜车",
+      "before": "06-night-ride/before.png",
+      "after": "06-night-ride/after.png"
+    }
+  ]
+}

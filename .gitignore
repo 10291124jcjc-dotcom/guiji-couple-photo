@@ -1,0 +1,24 @@
+# Personal photos and generated albums stay outside version control.
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.heic
+*.heif
+*.avif
+*.tif
+*.tiff
+*.html
+*.zip
+*.json
+!examples/pairs.json
+!examples/*/before.png
+!examples/*/after.png
+!examples/preview/[0-9][0-9].jpg
+.env
+.env.*
+/private/
+/output/
+/work/
+.DS_Store
+Thumbs.db
